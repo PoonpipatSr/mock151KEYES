@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Storage Practice Set</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 40px;
+      background: #f4f6f9;
+    }
+    h2 {
+      background: #3498db;
+      color: #fff;
+      padding: 8px;
+      border-radius: 6px;
+    }
+    section {
+      background: #fff;
+      padding: 20px;
+      margin-bottom: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    input, select, textarea {
+      display: block;
+      margin-top: 8px;
+      padding: 6px;
+      width: 250px;
+    }
+    button {
+      margin-top: 10px;
+      padding: 8px 12px;
+      background: #3498db;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #2b83c4;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💾 Storage Practice Set (1–5)</h1>
+
+  <!-- Practice 1 -->
+  <section>
+    <h2>Practice 1: Save Username</h2>
+    <input type="text" id="username" placeholder="Enter your name" />
+    <button id="saveNameBtn">Save</button>
+    <button id="clearNameBtn">Clear</button>
+    <p id="nameDisplay"></p>
+  </section>
+
+  <!-- Practice 2 -->
+  <section>
+    <h2>Practice 2: Dark / Light Mode</h2>
+    <button id="darkBtn">Dark Mode</button>
+    <button id="lightBtn">Light Mode</button>
+  </section>
+
+  <!-- Practice 3 -->
+  <section>
+    <h2>Practice 3: Remember Last Message</h2>
+    <textarea id="message" placeholder="Type something..."></textarea>
+    <button id="saveMsgBtn">Save Message</button>
+    <button id="clearMsgBtn">Clear</button>
+    <p id="msgDisplay"></p>
+  </section>
+
+  <!-- Practice 4 -->
+  <section>
+    <h2>Practice 4: Count Visits</h2>
+    <p id="visitCount"></p>
+    <button id="resetVisitBtn">Reset Count</button>
+  </section>
+
+  <!-- Practice 5 -->
+  <section>
+    <h2>Practice 5: Remember Login Session</h2>
+    <input type="text" id="loginUser" placeholder="Enter username" />
+    <button id="loginBtn">Login</button>
+    <button id="logoutBtn">Logout</button>
+    <p id="loginStatus"></p>
+  </section>
+
+  <script src="./self-practicew10.js"></script>
+</body>
+</html>
